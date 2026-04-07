@@ -1,0 +1,6 @@
+# Required on both platforms
+hid
+pynput
+
+# Windows only (monitor switching via DDC)
+# monitorcontrol ; sys_platform == "win32"
